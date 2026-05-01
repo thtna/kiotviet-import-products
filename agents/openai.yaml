@@ -1,0 +1,4 @@
+interface:
+  display_name: "KiotViet Import Products"
+  short_description: "Build, validate, self-heal, and batch KiotViet import Excel files."
+  default_prompt: "Create, validate, self-heal, and batch a KiotViet F&B or retail product import Excel file for 500 to 5000 products."
